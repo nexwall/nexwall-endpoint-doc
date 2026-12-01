@@ -2,13 +2,13 @@ import { themes as prismThemes } from 'prism-react-renderer'
 import type { Config } from '@docusaurus/types'
 import type * as Preset from '@docusaurus/preset-classic'
 
-const baseUrl = process.env.BASE_URL || '/nexwall-endpoint-doc/'
+const baseUrl = process.env.BASE_URL || '/'
 
 const config: Config = {
   title: 'Nexwall Endpoint Documentation',
   tagline: 'Design and technology of Nexwall Endpoint',
   favicon: 'img/favicon.svg',
-  url: 'https://nexwall.github.io',
+  url: process.env.SITE_URL || 'https://endpointdocs.nexwall.com.br',
   baseUrl,
   organizationName: 'nexwall',
   projectName: 'nexwall-endpoint-doc',
