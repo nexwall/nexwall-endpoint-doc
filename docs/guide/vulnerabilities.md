@@ -75,8 +75,8 @@ Partners can point their customers to it. It is rebuilt every six hours and list
 
 ## What it does not cover yet
 
-- Advisories exist for **Debian 11, 12 and 13** packages. Ubuntu, RPM-based distributions and Alpine are not in the feed yet.
+- Advisories exist for **Debian 12 and 13** and **Ubuntu 20.04, 22.04, 24.04 and 25.10** packages (Debian 11 is no longer listed by the Debian tracker). Fixes that need Ubuntu Pro are not offered, because a normal update cannot install them. RPM-based distributions and Alpine are not in the feed yet.
 - **Windows and macOS applications are inventoried**, but advisories for them are not in the feed yet. Until they are, those computers show no findings; that
   means "not covered", not "not vulnerable".
-- Severity comes from the Debian rating, the exploited list and the prediction score; no CVSS score is shown.
+- Severity comes from the distribution rating (Debian or Canonical), the exploited list and the prediction score. A CVSS score is shown in the text of Ubuntu advisories only.
 - The scan reports and does not update software. Updating is a decision for the administrator.
