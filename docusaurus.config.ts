@@ -35,6 +35,9 @@ const config: Config = {
     navbar: {
       title: 'NEXWALL',
       items: [
+        { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Administrator guide' },
+        { type: 'docSidebar', sidebarId: 'howto', position: 'left', label: 'How-to guides' },
+        { type: 'docSidebar', sidebarId: 'kba', position: 'left', label: 'Knowledge base' },
         { type: 'docSidebar', sidebarId: 'design', position: 'left', label: 'Endpoint design' },
         { href: 'https://github.com/nexwall/nexwall-endpoint-releasenotes', label: 'Release notes', position: 'right' }
       ]
