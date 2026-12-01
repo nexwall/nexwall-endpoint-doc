@@ -13,7 +13,7 @@ description: What the release candidate does not do yet, and what has and has no
 | Telemetry: Linux osquery and Falco; Windows Fibratus | Network sensors, antivirus engine |
 | Alerts with e-mail and webhook; response with approval | Isolation through the Nexwall firewall |
 | Seven protection settings (see [Policies](policies.md)) | Blocking by application control; category blocking on Linux |
-| Software inventory and vulnerability advisories for Debian packages | Advisories for Windows, macOS, Ubuntu, RPM and Alpine software |
+| Software inventory and vulnerability advisories for Debian and Ubuntu packages | Advisories for Windows, macOS, RPM-based and Alpine software |
 | Signed updates with rollback | Signed Windows binaries |
 
 Also:

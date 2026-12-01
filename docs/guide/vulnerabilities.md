@@ -28,7 +28,7 @@ The inventory is compared on the computer itself with a signed advisory feed. On
 ## The advisory feed
 
 A feed is a signed list of vulnerabilities, each with the affected package, the distribution release and the **first version that fixes it**.
-Nexwall builds it every six hours from the **Debian Security Tracker** and the **CISA catalogue of vulnerabilities exploited in the wild**,
+Nexwall builds it every six hours from the **Debian Security Tracker**, the **Ubuntu Security Notices** and the **CISA catalogue of vulnerabilities exploited in the wild**,
 and rates it with the **Exploit Prediction Scoring System** (EPSS). The result is:
 
 - **Critical**: known to be exploited by attackers now.
@@ -70,7 +70,7 @@ Medium findings appear on the Vulnerabilities page and the dashboard without an 
 
 ## The public advisory website
 
-The same list is published as a website that anybody can search by CVE, package or text, filtered by severity, Debian release or "exploited".
+The same list is published as a website that anybody can search by CVE, package or text, filtered by severity, release (Debian or Ubuntu) or "exploited".
 Partners can point their customers to it. It is rebuilt every six hours and lists the update time and the sources.
 
 ## What it does not cover yet
