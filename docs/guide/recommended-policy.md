@@ -15,6 +15,7 @@ setting of the base for the computers it applies to. A setting saved as **off** 
 | Web protection | monitor | Categories: malware, phishing, hacking, cryptojacking, stalkerware, piracy |
 | Device control | monitor | USB storage is reported (and blocked when you enforce) |
 | Threat protection | monitor | Default detection rules |
+| Malware signatures (YARA) | monitor | Known malware families in new and changed programs and scripts |
 | Software inventory and vulnerability scan | on | Hourly |
 
 Everything protective starts in **monitor** so that nothing breaks on the first day. When you are ready, set the mode to
