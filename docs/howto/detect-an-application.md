@@ -10,4 +10,4 @@ description: Pick applications or categories; the agent reports when they start.
 2. Search the application list (for example *torrent*) and add the applications, or add a whole category.
 3. Save. When one of these programs starts on a targeted computer you get a finding.
 
-Application control reports only in this release; it does not stop the program.
+In **monitor** it only reports. To refuse the programs set the mode to **enforce** (see [Enforce blocking](../guide/enforcement.md)); blocking is by program name.

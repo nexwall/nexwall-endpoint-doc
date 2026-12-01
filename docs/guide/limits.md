@@ -12,13 +12,14 @@ description: What the release candidate does not do yet, and what has and has no
 | Controller on one server and on the hosted lab cluster, console, administration API | High availability |
 | Telemetry: Linux osquery and Falco; Windows Fibratus | Network sensors, antivirus engine |
 | Alerts with e-mail and webhook; response with approval | Isolation through the Nexwall firewall |
-| Seven protection settings (see [Policies](policies.md)) | Blocking by application control; category blocking on Linux |
+| Seven protection settings (see [Policies](policies.md)); blocking of programs and web names in enforce mode (see [Enforce blocking](enforcement.md)) | Blocking by file content (a renamed copy of a blocked program starts); encrypted DNS (DoH/DoT) is not filtered |
 | Software inventory and vulnerability advisories for Debian and Ubuntu packages | Advisories for Windows, macOS, RPM-based and Alpine software |
 | Signed updates with rollback | Signed Windows binaries |
 
 Also:
 
-- Web protection works at the address level and can block other sites on the same address.
+- Web protection by name is a DNS filter: a browser that uses its own encrypted DNS (DoH/DoT) is not filtered, and a program that connects to a fixed address without a lookup is not filtered. On Linux the address-level rules add some protection and can block other sites on the same address.
+- Application blocking is by program name, not by file content. Windows needs the agent's `nx-blocked.exe` next to it. Linux needs root and a kernel with fanotify permission events; if the kernel lacks them the state says so.
 - There is no kernel component; a local administrator can stop the agent (tamper protection reports and restores settings).
 - Directory users and groups were tested automatically, not against a production directory.
 - Console languages: English, Spanish, Portuguese and Italian.

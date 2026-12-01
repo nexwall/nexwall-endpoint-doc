@@ -13,4 +13,4 @@ description: Choose categories from a list instead of typing domains.
 5. Save. Computers receive the policy within a minute.
 6. After a few days look at **Alerts** for what would have been blocked. Then change the mode to **enforce** and save.
 
-Category blocking needs DNS queries from the computer: Windows today (KBA-E004).
+In enforce mode the computer answers "no such name" for the category's domains on Linux and Windows. Categories are looked up at the Controller; see [Enforce blocking](../guide/enforcement.md) and KBA-E004.

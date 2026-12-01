@@ -32,8 +32,8 @@ applications are chosen from searchable lists.
 |---|---|
 | Host firewall | An inbound allow-list; the Controller link is always kept. Enforcing without an allow rule is refused when you save. Rules made by other products are not removed. |
 | Device control | Blocks USB storage devices by withdrawing their authorisation in the kernel; allowed vendor and product ids can be listed. |
-| Web protection | Blocks the addresses that listed domains and chosen **categories** resolve to, and raises a finding when the computer looks up a listed name. It works at the address level, so it can block other sites on the same address. Categories need a DNS source on the computer: Windows today. A Linux computer reports that categories are not enforced. |
-| Application control | Chosen applications and categories are detected when they start and reported. It does not block them yet. |
+| Web protection | In **enforce** the computer answers "no such name" for listed domains (and their subdomains), for wildcards such as `*.example.net` and for chosen **categories**, through a small DNS filter that runs on the computer. Everything else is forwarded unchanged to the DNS servers the computer already used. On Linux the address-level rules are kept as well. In **monitor** it only raises a finding. See [Enforce blocking](enforcement.md). |
+| Application control | In **monitor**, chosen applications and categories are reported when they start. In **enforce** they are refused at start, on Linux and on Windows. An allow-list of paths or hashes can be used instead. Blocking is by program name. See [Enforce blocking](enforcement.md). |
 | Exclusions | Events from a path or process are dropped at the agent; alert rules can be excluded in the Controller. |
 | Threat protection | Disable rules, set a minimum severity, choose rules for which isolation is requested (a person still approves). |
 | Tamper | A changed firewall, USB or web setting is put back and reported; a computer that stops reporting raises an alert after five minutes. |

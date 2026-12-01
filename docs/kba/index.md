@@ -20,3 +20,5 @@ Short articles, each with a symptom, the cause and the fix. Numbers start with K
 - [KBA-E010: Directory sync shows no users or groups](./kba-e010.md)
 - [KBA-E011: Collect a diagnostic bundle for support](./kba-e011.md)
 - [KBA-E012: The agent runs out of memory on a small virtual machine](./kba-e012.md)
+- [KBA-E013: A program is not blocked although application control is in enforce mode](./kba-e013.md)
+- [KBA-E014: A blocked website still opens](./kba-e014.md)
