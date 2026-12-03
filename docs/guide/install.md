@@ -55,6 +55,20 @@ msiexec /i nexwall-endpoint-<version>-x64.msi /qn NEXWALL_URL=https://<server>:8
 The service `NexwallAgent` starts, enrols and starts the Windows sensor. Windows Defender stays the antivirus; Nexwall never
 registers itself as one. The installer is not code-signed yet, so SmartScreen may warn.
 
+## Response channel (isolate, collect, end a process)
+
+Response actions only reach a computer whose agent has the response channel on. Every order is signed and the agent checks it
+with the policy key, so the channel needs `NEXWALL_POLICY_KEY`.
+
+- **Agent builds up to 0.1.0-rc1.23:** the channel is **off** until you turn it on with `NEXWALL_RESPONSE=on`.
+- **Later builds:** a **new** installation has it on once the policy key is configured. An upgrade keeps what the computer
+  had. To keep it off, set `NEXWALL_RESPONSE=off` (Windows: `msiexec ... NEXWALL_RESPONSE=off`; Linux: set
+  `NEXWALL_RESPONSE=off` in the environment of the first installation or in `agent.conf`).
+
+To change it on an installed computer, edit the agent configuration (Linux `/etc/nexwall/agent.conf`, Windows
+`C:\ProgramData\Nexwall\agent.conf`), set `NEXWALL_RESPONSE=on` or `off`, and restart the agent (`systemctl restart
+nexwall-agent`, or `Restart-Service NexwallAgent`).
+
 ## 5. Check
 
 Within a minute the computer appears under **Devices** with its operating system, agent version and the health of each sensor.
