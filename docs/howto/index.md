@@ -14,5 +14,6 @@ description: Step by step procedures for the common tasks.
 - [Turn on vulnerable software scanning](./turn-on-vulnerability-scanning.md): One button, then read the page.
 - [Get an e-mail when serious vulnerable software appears](./get-vulnerability-alerts-by-email.md): Add an e-mail route for high and critical alerts.
 - [Isolate a computer and release it](./isolate-and-release.md): Two administrators, one decision each.
+- [Try automatic response in dry run](./automatic-response-dry-run.md): See what it would isolate before it changes anything.
 - [Connect Active Directory](./sync-active-directory.md): Run nx-dirsync on a computer that can see a domain controller.
 - [Publish the vulnerability feed (operator)](./publish-the-advisory-feed.md): Build, sign and publish the feed on the update channel.

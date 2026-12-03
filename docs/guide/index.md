@@ -18,7 +18,8 @@ This guide follows the order of a first day:
 5. [Directory sync](directory.md): use groups and users from Active Directory, LDAP or Microsoft Entra ID in policies.
 6. [Enforce blocking](enforcement.md) and the [recommended base policy](recommended-policy.md): turn monitoring into blocking safely.
 7. [Alerts and response](alerts-response.md): e-mail and webhook notifications, isolating a computer, approvals.
-8. [Limits of this release](limits.md): what is not in the release candidate, so that you test what exists.
+8. [Automatic response and the Response Desk](automatic-response.md): isolate by itself within limits, dry run first.
+9. [Limits of this release](limits.md): what is not in the release candidate, so that you test what exists.
 
 Short answers to specific problems are in the **Knowledge base**, and step by step procedures in **How-to guides** (top menu).
 

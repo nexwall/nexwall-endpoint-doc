@@ -62,3 +62,18 @@ Within a minute the computer appears under **Devices** with its operating system
 ![Devices](./img/en-devices.png)
 
 If it does not, see the knowledge base article *The computer does not appear after installation*.
+
+## Mail relay (operator)
+
+Alert and response e-mail is sent by the Controller's alerter. Without a relay the e-mail routes queue and wait. Set it in the Helm values:
+
+```
+mail:
+  host: smtp.example.net      # relay address
+  port: 587                   # 587 STARTTLS, 465 with implicitTLS, 25 with plaintextPrivate
+  from: endpoint@example.net  # sender address
+  plaintextPrivate: false     # true only for a relay on a private address (for example a VPN) with no TLS and no login
+  implicitTLS: false
+```
+
+Apply it with `helm upgrade --reuse-values --set mail.host=... --set mail.from=...`. Then add an e-mail route in the console and check **Recent deliveries**.

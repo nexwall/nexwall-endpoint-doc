@@ -20,7 +20,7 @@ Open **Settings**, **Notification routes**, and add a route:
 - **E-mail**: the recipient address. The operator of the Controller chooses the mail relay; you choose only who receives.
 - **Webhook**: an https address. Every delivery is signed with a secret shown once when you create the route (`X-Nexwall-Signature`).
 
-Choose the lowest severity that should be sent. **Recent deliveries** below the routes shows what was sent and why one failed.
+Choose the lowest severity that should be sent. Every step of a response action (requested, approved, succeeded, failed) is sent too; see [Automatic response](automatic-response.md). **Recent deliveries** below the routes shows what was sent and why one failed.
 
 ![Settings](./img/en-settings.png)
 
