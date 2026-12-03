@@ -9,7 +9,7 @@ slug: /design/overview
 Nexwall Endpoint is under development and has not been released. This page describes the design. Anything marked as a target is a goal that has not been measured yet. The [Status](status.md) page lists what has been built and verified.
 :::
 
-Nexwall Endpoint is an endpoint detection and response (EDR) product, with extended detection (XDR) and managed detection and response (MDR) services built on top. It is designed to work together with Nexwall Firewall: the endpoint sees what happens on the device, the firewall controls the network around it, and each can act on what the other finds.
+Nexwall Endpoint is an endpoint detection and response (EDR) product: it detects and contains. Extended detection (XDR) and managed services are a later direction, not part of the current product. It is designed to work together with Nexwall Firewall: the endpoint sees what happens on the device, the firewall controls the network around it, and each can act on what the other finds.
 
 ## Design principles
 
