@@ -1,0 +1,34 @@
+{
+  "link.title.Endpoint design": {
+    "message": "Diseño de Endpoint",
+    "description": "link.title.Endpoint design"
+  },
+  "link.title.Nexwall": {
+    "message": "Nexwall",
+    "description": "link.title.Nexwall"
+  },
+  "link.item.label.Website": {
+    "message": "Sitio web",
+    "description": "link.item.label.Website"
+  },
+  "link.item.label.Overview": {
+    "message": "Resumen",
+    "description": "link.item.label.Overview"
+  },
+  "link.item.label.Architecture": {
+    "message": "Arquitectura",
+    "description": "link.item.label.Architecture"
+  },
+  "link.item.label.Components": {
+    "message": "Componentes",
+    "description": "link.item.label.Components"
+  },
+  "link.item.label.Status": {
+    "message": "Estado",
+    "description": "link.item.label.Status"
+  },
+  "copyright": {
+    "message": "Copyright © 2026 Nexwall. Documentación bajo licencia CC BY-NC 4.0.",
+    "description": "copyright"
+  }
+}

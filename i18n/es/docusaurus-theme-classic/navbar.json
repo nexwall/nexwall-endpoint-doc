@@ -1,0 +1,26 @@
+{
+  "title": {
+    "message": "NEXWALL",
+    "description": "The title in the navbar"
+  },
+  "item.label.Administrator guide": {
+    "message": "Guía del administrador",
+    "description": "Navbar item with label Administrator guide"
+  },
+  "item.label.How-to guides": {
+    "message": "Guías prácticas",
+    "description": "Navbar item with label How-to guides"
+  },
+  "item.label.Knowledge base": {
+    "message": "Base de conocimiento",
+    "description": "Navbar item with label Knowledge base"
+  },
+  "item.label.Endpoint design": {
+    "message": "Diseño de Endpoint",
+    "description": "Navbar item with label Endpoint design"
+  },
+  "item.label.Release notes": {
+    "message": "Notas de versión",
+    "description": "Navbar item with label Release notes"
+  }
+}

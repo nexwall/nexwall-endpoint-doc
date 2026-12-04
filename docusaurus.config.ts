@@ -17,7 +17,15 @@ const config: Config = {
   themes: ['@docusaurus/theme-mermaid'],
   future: { v4: true, faster: true },
 
-  i18n: { defaultLocale: 'en', locales: ['en'] },
+  i18n: {
+    defaultLocale: 'en',
+    locales: ['en', 'es', 'pt-BR'],
+    localeConfigs: {
+      en: { label: 'English', htmlLang: 'en' },
+      es: { label: 'Español', htmlLang: 'es' },
+      'pt-BR': { label: 'Português (Brasil)', htmlLang: 'pt-BR' }
+    }
+  },
 
   presets: [
     [
@@ -39,7 +47,8 @@ const config: Config = {
         { type: 'docSidebar', sidebarId: 'howto', position: 'left', label: 'How-to guides' },
         { type: 'docSidebar', sidebarId: 'kba', position: 'left', label: 'Knowledge base' },
         { type: 'docSidebar', sidebarId: 'design', position: 'left', label: 'Endpoint design' },
-        { href: 'https://github.com/nexwall/nexwall-endpoint-releasenotes', label: 'Release notes', position: 'right' }
+        { href: 'https://releasenotes-endpoint.nexwall.com.br/', label: 'Release notes', position: 'right' },
+        { type: 'localeDropdown', position: 'right' }
       ]
     },
     footer: {
